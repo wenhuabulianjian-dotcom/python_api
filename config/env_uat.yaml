@@ -1,0 +1,5 @@
+# config/env_sit.yaml
+env_name: "UAT预发布环境"
+base_url: "https://restful-booker.herokuapp.com"
+admin_user: "admin"
+admin_pass: "password123"

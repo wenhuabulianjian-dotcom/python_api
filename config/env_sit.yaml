@@ -1,0 +1,5 @@
+# config/env_sit.yaml
+env_name: "SIT测试环境"
+base_url: "https://restful-booker.herokuapp.com"
+admin_user: "admin"
+admin_pass: "password123"

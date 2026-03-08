@@ -1,0 +1,8 @@
+# data/test_user_data.yaml
+create_order_cases:
+  - title: "正向场景_创建含早晚餐预订"
+    depositpaid: true
+    additionalneeds: "Breakfast and Dinner"
+  - title: "正向场景_创建无附加要求预订"
+    depositpaid: false
+    additionalneeds: "None"

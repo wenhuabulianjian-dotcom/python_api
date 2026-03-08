@@ -1,0 +1,6 @@
+# requirements.txt 内容
+pytest==8.1.1
+requests==2.31.0
+pyyaml==6.0.1
+allure-pytest==2.13.5
+Faker==24.4.0
